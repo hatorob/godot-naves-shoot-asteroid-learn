@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://l6dq6cpr4o5w"]
+
+[ext_resource type="Texture2D" uid="uid://biq36cyacdwvh" path="res://assets/fondo/fondo_espacio_512.png" id="1_hyk8p"]
+
+[node name="Main" type="Node2D" unique_id=1256297955]
+metadata/_edit_group_ = true
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1656586267]
+z_index = -1
+position = Vector2(576, 324)
+scale = Vector2(2.8271484, 1.8789064)
+texture = ExtResource("1_hyk8p")
