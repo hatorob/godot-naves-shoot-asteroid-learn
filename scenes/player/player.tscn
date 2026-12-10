@@ -2,15 +2,23 @@
 
 [ext_resource type="Texture2D" uid="uid://ck3yxt5scjd4u" path="res://assets/nave/nave.png" id="1_8afob"]
 [ext_resource type="Script" uid="uid://b2avjcpcr1wyb" path="res://scenes/player/player.gd" id="1_dovo2"]
+[ext_resource type="Texture2D" uid="uid://43d4dyhj5cnp" path="res://assets/nave/nave_fuego_3f.png" id="3_gmlin"]
 
 [node name="Player" type="CharacterBody2D" unique_id=74392294]
 script = ExtResource("1_dovo2")
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=130116827]
+[node name="Nave" type="Sprite2D" parent="." unique_id=130116827]
 rotation = 1.5707964
 scale = Vector2(2.5, 2.5)
 texture = ExtResource("1_8afob")
+
+[node name="Turbine" type="Sprite2D" parent="." unique_id=1460282408]
+visible = false
+position = Vector2(-41.337723, 2.9121742e-07)
+rotation = 1.5707964
+scale = Vector2(0.78793067, 1.5986205)
+texture = ExtResource("3_gmlin")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1915079765]
 rotation = 1.5712888

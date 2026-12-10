@@ -13,5 +13,6 @@ scale = Vector2(2.8271484, 1.8789064)
 texture = ExtResource("1_hyk8p")
 
 [node name="Player" parent="." unique_id=74392294 instance=ExtResource("2_iuonh")]
-position = Vector2(117, 274)
-speed = 450
+position = Vector2(120, 272)
+speed = 450.0
+acceleration = 2000.0
