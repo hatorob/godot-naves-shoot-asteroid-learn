@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://x3vdpp5r4d6g"]
+
+[ext_resource type="Texture2D" uid="uid://dj1qysoxf6g7n" path="res://assets/laser/laser_rojo.png" id="1_0kheo"]
+[ext_resource type="Script" uid="uid://ctcgk5iq2b7i1" path="res://scenes/laser/laser.gd" id="1_j8ec3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8ec3"]
+size = Vector2(20, 6)
+
+[node name="Laser" type="Area2D" unique_id=433166729 groups=["laser"]]
+script = ExtResource("1_j8ec3")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1051904592]
+rotation = 1.5704999
+texture = ExtResource("1_0kheo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2144101224]
+shape = SubResource("RectangleShape2D_j8ec3")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=2019253101]
+rect = Rect2(-10, -3, 20, 6)
+
+[connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]
